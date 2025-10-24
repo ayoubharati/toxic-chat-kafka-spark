@@ -1,0 +1,3 @@
+pyspark
+transformers
+kafka-python

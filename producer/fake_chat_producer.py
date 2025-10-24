@@ -8,7 +8,7 @@ producer = KafkaProducer(
 
 messages = [
     {"user":"Alice","text":"Hello!"},
-    {"user":"Bob","text":"You're an idiot!"},  # toxic
+    {"user":"Bob","text":"You're an idiot!"},
 ]
 
 while True:
